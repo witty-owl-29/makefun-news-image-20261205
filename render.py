@@ -21,12 +21,6 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
-for cand in (HERE.parents[2] / "improvement" / "scene-library",
-             HERE.parents[1] / "improvement" / "scene-library",
-             HERE / "scene-library"):
-    if (cand / "scenes.py").exists():
-        sys.path.insert(0, str(cand))
-        break
 sys.path.insert(0, str(HERE))
 from scenes import draw_scene, SCENES  # noqa: E402
 import worldmap  # noqa: E402
