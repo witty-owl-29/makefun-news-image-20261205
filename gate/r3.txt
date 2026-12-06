@@ -1,0 +1,15 @@
+**Verdict: Entry A is the stronger front page.**
+
+**Criterion 1 — Day clearly named:** Tie. Both lead with a bold "Saturday 5 December 2026" masthead, a UTC "Saturday in Six Moments" timeline, and a date-check footnote. Equivalent.
+
+**Criterion 2 — Story selection and geographic coverage:** Near tie. Both run the same 29 stories across markets, justice, India–Russia diplomacy, Ukraine, Gambia, F1 Abu Dhabi, Fiji, Qatar, plus a 16-story sidebar and a "where it happened" map. A edges ahead because its per-story "WHY" lines (e.g., "first US firing-squad execution since 1845") add selection rationale B lacks.
+
+**Criterion 3 — Accuracy and readability:** A wins. A's stories carry explicit context boxes and tidy source/confirmation tags. B has a labeling flaw: story 3 (Kherson heat cuts) sits under a huge banner reading "40,500 WITHOUT HEAT" while the category strip says WAR· KHERSON, and story 4's banner "OIL KEEPS FLOWING" partially contradicts the nuance of the headline ("will keep flowing despite US pressure"). B's caps banners sometimes shout what the deck already says, hurting flow.
+
+**Criterion 4 — Faithfulness without hype:** A wins. A's kicker ("a Saturday of markets, justice and poles") and attributions (CoinGlass, Natogaz, USGS) stay measured; every claim is sourced and hedged where appropriate ("damage is unverified"). B's kicker ("a Saturday of shocks") and block-caps banners ("LOWEST SINCE JAN 2024," "FIRST SINCE 1961") lean toward tabloid-style drumming.
+
+**Criterion 5 — Craft and legibility at 300px:** A wins narrowly. A's flat, high-contrast pictograms (declining chart, checkered-flag car, marble voting drum, quake seismograph) remain instantly recognisable when scaled down, and its white story blocks with dark deck text read cleanly. B's dark hero banners look striking at full size but their thin yellow caps text degrades more at 300px, and the Kherson sunburst image reads as generic weather rather than a heat-cut story.
+
+**Overall:** A combines the same editorial scope with better explanatory discipline, cleaner sourcing, less hype, and more resilient graphics. **Pick: Entry A.**
+
+[usage: 2844 in + 733 out tokens, est cost $0.00000]

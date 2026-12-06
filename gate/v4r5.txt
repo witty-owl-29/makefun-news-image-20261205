@@ -1,0 +1,15 @@
+**Winner: Entry A.**
+
+**Criterion 1 — Day named:** Both lead with "Saturday 5 December 2026" in the masthead and both include a "DATE CHECK" line excluding stories from 4 Dec. Tie.
+
+**Criterion 2 — Story selection and geography:** Nearly identical 29-story sets: markets, the Fort Hood execution, Putin–Modi oil, Kherson heat strikes, Gambia's marble vote, Hadjar's pole, Dzerzhinsk, Sydney heatwave, Malaysia–Singapore, Odisha, Merz/frozen assets, Fiji quake, Doha/Gaza, plus 16 secondary stories and a world map. Both cover all inhabited continents. Tie.
+
+**Criterion 3 — Accuracy and readability:** Both attribute every story (Reuters, AP, USGS, etc.) and use consistent CONFIRMED/OFFICIAL/REPORTED tags. A's body copy is slightly cleaner and more complete — e.g., its Hasan item explains "first US military execution since 1961" in a WHY box, and its Bitcoin item gives the full price path. B's version is comparable but its "WHY IT MATTERS" text is denser and one figure ("65 years, by firing squad since WWII") is slightly muddled. Edge: A.
+
+**Criterion 4 — Faithfulness without hype:** Both are restrained. B's cover lines ("Lowest since Jan 2024", "First since 1961") are punchy but factual; A's are equally sober. B's subhead "a city left freezing" is mild editorialising; A's "justice and poles" is neutral. Edge: A, marginally.
+
+**Criterion 5 — Craft and legibility at 300px:** This is decisive. A's grid keeps every headline, kicker and caption fully legible; its illustrations (falling bitcoin chart, firing-squad silhouette, Indian flag, F1 car, factory, thermometer) are simple and instantly readable. B has real defects: the "SATURDAY IN SIX MOMENTS" timeline is clipped — "Gambia polls open", "Bitcoin $40,833 low", "Hadjar F1 pole" and "SpaceX launch" are cut off mid-line — and several story captions truncate ("Barrow favoured for a third term…", "Kiev said, unverified."). B's illustrations are more atmospheric but some (the dark execution scene, the burning plant) are harder to parse at small size. Clear edge: A.
+
+**Overall:** The two entries are content twins, but A executes the layout cleanly while B suffers visible text clipping and crowding. **Entry A is the stronger front page.**
+
+[usage: 2844 in + 639 out tokens, est cost $0.00000]

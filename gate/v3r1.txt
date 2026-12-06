@@ -1,0 +1,15 @@
+**Verdict: Entry B is the stronger front page.**
+
+**Criterion 1 — Day clearly named:** Both mastheads state "Saturday 5 December 2026" prominently, and both include a "Saturday in Six Moments" UTC timeline plus a date-check footer. Tie.
+
+**Criterion 2 — Story selection and geography:** Nearly identical 29-story budgets spanning markets (US/global), US justice, Ukraine, India, Gambia, F1, Syria/Doha, Malaysia–Singapore, Odisha, Brussels, Fiji, plus sport and a world map. B promotes the Putin–India oil story to the lead row, which is arguably the bigger Saturday diplomatic story, and keeps the same breadth. Slight edge to B.
+
+**Criterion 3 — Accuracy and readability:** Both are clean and sourced. A's Fort Hood deck ("the first US military execution in 65 years, by firing squad since WWII") is muddled — two framings jammed together. B's version ("first US military execution since 1961") is crisper and matches its "1961" badge. A's third headline ("40,500 without heat") merely repeats the stat banner above it, wasting the headline slot; B's "Russian strikes cut heat for 40,500" is a proper sentence. Edge to B.
+
+**Criterion 4 — Faithfulness without hype:** Both use sober decks, attribution badges (CONFIRMED/REPORTED/OFFICIAL), and "WHY IT MATTERS" context boxes without sensationalism. A's "First since 1961" banner is punchy but factual. Tie.
+
+**Criterion 5 — Craft and legibility at 300px:** This is the decider. B's illustrations are consistently recognisable: the firing-squad scene with rifle and 1961 badge, the oil pipeline with flags, the ballot urn, the red F1 car, the burning plant, the strait handshake. A's artwork is more abstract — the Fort Hood panel is a dark, hard-to-read interior, the Kherson panel is a loose diagram, and several small tiles (voting by marble, boundary sealed) read as generic shapes. B's map pins and timeline are also slightly cleaner.
+
+**Overall: Entry B**, for clearer visual storytelling, tighter headlines, and a more logical lead-story hierarchy, with accuracy and craft both marginally ahead.
+
+[usage: 2844 in + 778 out tokens, est cost $0.00000]

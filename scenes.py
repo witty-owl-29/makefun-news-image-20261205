@@ -72,26 +72,43 @@ def rifles(w, h):
 
 
 def explosion(w, h):
-    img, d = _canvas(w, h, (16, 14, 30), (60, 26, 18))
-    # blast behind skyline
-    cx, cy = _s(w * 0.50), _s(h * 0.40)
-    for r, col in [(0.34, (255, 120, 40)), (0.25, (255, 170, 60)), (0.16, (255, 220, 130))]:
+    img, d = _canvas(w, h, (12, 16, 34), (30, 34, 52))
+    base = _s(h * 0.98)
+    # missile streaks
+    for mx, my in [(0.08, 0.06), (0.30, 0.02)]:
+        d.line([(_s(w * mx), _s(h * my)), (_s(w * (mx + 0.20)), _s(h * (my + 0.20)))],
+               fill=(255, 200, 120), width=_s(3))
+        d.polygon([(_s(w * (mx + 0.20)), _s(h * (my + 0.20))), (_s(w * (mx + 0.16)), _s(h * (my + 0.17))),
+                   (_s(w * (mx + 0.17)), _s(h * (my + 0.22)))], fill=(255, 160, 80))
+    # power plant with cooling towers, one hit
+    for tx in (0.32, 0.54):
+        d.polygon([(_s(w * tx), base), (_s(w * (tx + 0.035)), _s(h * 0.30)),
+                   (_s(w * (tx + 0.115)), _s(h * 0.30)), (_s(w * (tx + 0.15)), base)], fill=(78, 80, 94))
+        d.rectangle([_s(w * (tx + 0.025)), _s(h * 0.28), _s(w * (tx + 0.125)), _s(h * 0.325)], fill=(100, 102, 116))
+    d.rectangle([_s(w * 0.22), _s(h * 0.72), _s(w * 0.80), base], fill=(52, 54, 66))
+    # blast on the left tower
+    cx, cy = _s(w * 0.395), _s(h * 0.34)
+    for r, col in [(0.13, (255, 120, 40)), (0.09, (255, 175, 65)), (0.055, (255, 225, 140))]:
         rr = _s(min(w, h) * r)
         d.ellipse([cx - rr, cy - rr, cx + rr, cy + rr], fill=col)
-    for dx, dy in [(-0.30, -0.22), (0.28, -0.26), (-0.24, 0.18), (0.30, 0.16), (0.0, -0.34)]:
-        d.line([(cx, cy), (cx + _s(w * dx), cy + _s(h * dy))], fill=(255, 190, 90), width=_s(4))
-    # city skyline in front
-    base = _s(h * 0.98)
-    for bx, bw, bh in [(0.02, 0.13, 0.30), (0.17, 0.11, 0.42), (0.30, 0.14, 0.26),
-                       (0.58, 0.12, 0.36), (0.72, 0.13, 0.24), (0.87, 0.11, 0.34)]:
-        d.rectangle([_s(w * bx), base - _s(h * bh), _s(w * (bx + bw)), base], fill=(18, 18, 26))
-        for wy in (0.10, 0.18):
-            d.rectangle([_s(w * (bx + 0.03)), base - _s(h * (bh - wy)), _s(w * (bx + 0.06)), base - _s(h * (bh - wy - 0.05))],
-                        fill=(255, 210, 120))
-    # snow dots
-    for sx, sy in [(0.10, 0.14), (0.26, 0.08), (0.44, 0.12), (0.66, 0.10), (0.82, 0.16), (0.92, 0.08), (0.36, 0.20), (0.74, 0.22)]:
+    for dx, dy in [(-0.13, -0.12), (0.12, -0.14), (-0.10, 0.08), (0.13, 0.06)]:
+        d.line([(cx, cy), (cx + _s(w * dx), cy + _s(h * dy))], fill=(255, 190, 90), width=_s(3))
+    # crack down the hit tower
+    d.line([(cx, cy), (_s(w * 0.36), _s(h * 0.55)), (_s(w * 0.40), _s(h * 0.72))], fill=(20, 20, 26), width=_s(3))
+    # smoke from the hit tower
+    for sx, sy, sr in [(0.42, 0.24, 0.07), (0.48, 0.16, 0.055), (0.36, 0.12, 0.045)]:
+        x, y, r = _s(w * sx), _s(h * sy), _s(min(w, h) * sr)
+        d.ellipse([x - r, y - r, x + r, y + r], fill=(105, 108, 118))
+    # dark apartment blocks, windows out
+    for bx, bw, bh in [(0.03, 0.12, 0.34), (0.82, 0.12, 0.40)]:
+        d.rectangle([_s(w * bx), base - _s(h * bh), _s(w * (bx + bw)), base], fill=(16, 18, 28))
+        for wy in (0.08, 0.16, 0.24):
+            d.rectangle([_s(w * (bx + 0.03)), base - _s(h * (bh - wy)), _s(w * (bx + 0.06)),
+                         base - _s(h * (bh - wy - 0.045))], fill=(60, 66, 84))
+    # snow
+    for sx, sy in [(0.12, 0.12), (0.24, 0.06), (0.62, 0.10), (0.78, 0.06), (0.90, 0.14), (0.70, 0.20)]:
         x, y = _s(w * sx), _s(h * sy)
-        d.ellipse([x - _s(3), y - _s(3), x + _s(3), y + _s(3)], fill=(230, 240, 255))
+        d.ellipse([x - _s(3), y - _s(3), x + _s(3), y + _s(3)], fill=(235, 244, 255))
     return _done(img, w, h)
 
 
@@ -133,6 +150,15 @@ def marbles(w, h):
 
 def f1car(w, h):
     img, d = _canvas(w, h, (30, 60, 110), (90, 140, 200))
+    # grandstand
+    d.rectangle([_s(w * 0.55), _s(h * 0.16), _s(w * 0.98), _s(h * 0.44)], fill=(200, 205, 215))
+    for i in range(6):
+        for j in range(3):
+            d.ellipse([_s(w * (0.58 + i * 0.065)), _s(h * (0.20 + j * 0.07)),
+                       _s(w * (0.60 + i * 0.065)), _s(h * (0.24 + j * 0.07))],
+                      fill=(240, 180, 90) if (i + j) % 2 else (90, 140, 220))
+    d.polygon([(_s(w * 0.53), _s(h * 0.16)), (_s(w * 0.76), _s(h * 0.06)), (_s(w * 1.0), _s(h * 0.16))],
+              fill=(160, 165, 178))
     gy = _s(h * 0.78)
     d.rectangle([0, gy, _s(w), _s(h)], fill=(40, 40, 46))
     d.rectangle([0, gy, _s(w), gy + _s(3)], fill=(240, 240, 240))
@@ -158,9 +184,18 @@ def f1car(w, h):
 def factory(w, h):
     img, d = _canvas(w, h, (70, 60, 70), (140, 90, 70))
     base = _s(h * 0.94)
+    # main hall with sawtooth roof
     d.rectangle([_s(w * 0.08), _s(h * 0.52), _s(w * 0.92), base], fill=(60, 56, 60))
+    for i in range(4):
+        rx = _s(w * (0.08 + i * 0.21))
+        d.polygon([(rx, _s(h * 0.52)), (rx + _s(w * 0.10), _s(h * 0.40)), (rx + _s(w * 0.21), _s(h * 0.52))],
+                  fill=(84, 78, 82))
+    for i in range(6):
+        wx = _s(w * (0.13 + i * 0.13))
+        d.rectangle([wx, _s(h * 0.62), wx + _s(w * 0.07), _s(h * 0.76)], fill=(255, 190, 90))
     for cx in (0.22, 0.44, 0.66):
         d.rectangle([_s(w * cx), _s(h * 0.18), _s(w * (cx + 0.07)), _s(h * 0.52)], fill=(80, 74, 78))
+        d.rectangle([_s(w * cx), _s(h * 0.18), _s(w * (cx + 0.07)), _s(h * 0.24)], fill=(200, 70, 60))
     # flames
     for fx, fh in [(0.30, 0.30), (0.50, 0.40), (0.70, 0.26)]:
         cx, top = _s(w * fx), _s(h * (0.52 - fh))
@@ -262,8 +297,13 @@ def parliament(w, h):
 
 def quake(w, h):
     img, d = _canvas(w, h, (20, 30, 60), (30, 70, 110))
-    # island
-    d.ellipse([_s(w * 0.30), _s(h * 0.30), _s(w * 0.72), _s(h * 0.52)], fill=(90, 170, 90))
+    # island with sandy rim
+    d.ellipse([_s(w * 0.28), _s(h * 0.28), _s(w * 0.74), _s(h * 0.54)], fill=(235, 210, 150))
+    d.ellipse([_s(w * 0.33), _s(h * 0.31), _s(w * 0.69), _s(h * 0.51)], fill=(90, 170, 90))
+    # wave rings around the island
+    for rr in (0.30, 0.38):
+        d.arc([_s(w * (0.51 - rr)), _s(h * (0.41 - rr * 0.5)), _s(w * (0.51 + rr)), _s(h * (0.41 + rr * 0.5))],
+              15, 165, fill=(150, 200, 240), width=_s(3))
     # palm
     px, py = _s(w * 0.52), _s(h * 0.34)
     d.line([(px, py + _s(h * 0.10)), (px + _s(4), py - _s(h * 0.06))], fill=(120, 85, 50), width=_s(4))
@@ -283,9 +323,15 @@ def quake(w, h):
 def dome(w, h):
     img, d = _canvas(w, h, (250, 190, 120), (250, 225, 180))
     base = _s(h * 0.94)
-    # skyline
-    for bx, bw, bh in [(0.04, 0.10, 0.30), (0.16, 0.08, 0.42), (0.78, 0.09, 0.38), (0.89, 0.08, 0.26)]:
-        d.rectangle([_s(w * bx), base - _s(h * bh), _s(w * (bx + bw)), base], fill=(150, 130, 110))
+    # Doha skyline towers
+    for bx, bw, bh in [(0.03, 0.07, 0.46), (0.12, 0.06, 0.34), (0.80, 0.06, 0.52), (0.88, 0.07, 0.38), (0.20, 0.05, 0.26)]:
+        d.rectangle([_s(w * bx), base - _s(h * bh), _s(w * (bx + bw)), base], fill=(120, 140, 165))
+        d.polygon([(_s(w * bx), base - _s(h * bh)), (_s(w * (bx + bw / 2)), base - _s(h * (bh + 0.07))),
+                   (_s(w * (bx + bw)), base - _s(h * bh))], fill=(100, 120, 148))
+        for wy in (0.10, 0.20, 0.30):
+            if wy < bh:
+                d.rectangle([_s(w * (bx + 0.015)), base - _s(h * (bh - wy)), _s(w * (bx + bw - 0.015)),
+                             base - _s(h * (bh - wy - 0.04))], fill=(250, 225, 160))
     # dome building
     cx = _s(w * 0.50)
     d.rectangle([_s(w * 0.28), _s(h * 0.56), _s(w * 0.72), base], fill=(235, 225, 205))

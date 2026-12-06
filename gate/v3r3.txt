@@ -1,0 +1,13 @@
+**Verdict: Entry A is the stronger front page.**
+
+**Criterion 1 — Day clearly named:** Both name "Saturday 5 December 2026" prominently and both include a "DATE CHECK" footer excluding stories from 4 Dec. Tie.
+
+**Criterion 2 — Story selection and geography:** Both carry the same 13 lead stories plus 16 secondary items, spanning markets, war, diplomacy, sport, disaster, weather and quake across all inhabited continents. B promotes the India oil story to the top row, giving slightly better top-line geographic balance; A's top row is markets/justice/war. Slight edge to B, but marginal.
+
+**Criterion 3 — Accuracy and readability:** Both are factually consistent (the $40,833 low, 19:17 Hasan pronouncement, 40,500 without heat, M6.4 at 575 km all reconcile with the stat bar). B's execution framing ("first US military execution since 1961") is cleaner than A's slightly tangled "first US military execution in 65 years, by firing squad since WWII." Small edge to B.
+
+**Criterion 4 — Faithfulness without hype:** Both use sober headlines and source/verification tags. A's "WHY IT MATTERS" lines are more explanatory; B's are comparable. Tie.
+
+**Criterion 5 — Craft and legibility at 300px (decisive):** A's illustrations are clearly recognisable: the bitcoin decline chart, the prison-cell firing-squad scene, the burning power plant, the marble voting jar, the F1 car, the thermometer, the island with subsidence arrow. B's drawings are more abstract and harder to parse — the execution panel reads as coloured blocks, the India flag scene is muddled, and the unexplained "4 yrs" badge is confusing. A's panels also carry mini
+
+[usage: 2844 in + 800 out tokens, est cost $0.00000]

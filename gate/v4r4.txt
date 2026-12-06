@@ -1,0 +1,15 @@
+**Verdict: Entry A is the stronger front page.**
+
+**1. Day named** — Both name "Saturday 5 December 2026" prominently. Tie.
+
+**2. Story selection and geography** — Nearly identical 29-story agendas: markets, Fort Hood execution, India oil diplomacy, Kherson strikes, Gambia's marble vote, F1 pole, Sydney heatwave, Fiji quake, Doha forum, plus 16 secondary stories and a world map. Both cover all inhabited continents. Tie, with A's map slightly larger and easier to parse.
+
+**3. Accuracy and readability** — Both are internally consistent (numbers match across stat bar, cards, and timeline; the date-check footnote is a nice touch in both). A's body text is fully legible with clean hierarchy. B's timeline labels are clipped ("Gambia polls open", "Bitcoin $40,833 low" cut off at the bottom edge), and B's smaller type is denser. **A wins.**
+
+**4. Faithfulness without hype** — Both attribute every story (Reuters, AP, USGS, etc.) and use CONFIRMED/REPORTED/OFFICIAL tags. B adds a bit more context (Hasan's 2009 attack, the $126,200 record) — genuinely informative, not hype. A's "WHY IT MATTERS" boxes do similar work. Slight edge to B for depth, but both are restrained.
+
+**5. Craft and legibility at 300px** — A's illustrations are bolder and more recognisable: the bitcoin chart with a clear "▼ 3 DAYS: -30%" annotation, the flag scenes, the F1 car, the thermometer. B's panels are moodier and some scenes are harder to read at small size (the dark Fort Hood cell, the Kherson plant), and B's card banners ("Lowest since Jan 2024") sit awkwardly over the art. A also avoids B's clipped timeline. **A wins.**
+
+**Overall: Entry A** — same editorial substance, but better executed: cleaner hierarchy, nothing clipped, and clearer drawn scenes at thumbnail size. B's extra context is admirable but undermined by legibility and layout flaws.
+
+[usage: 2844 in + 499 out tokens, est cost $0.00000]

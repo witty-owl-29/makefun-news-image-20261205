@@ -1,0 +1,15 @@
+**Verdict: Entry B is the stronger front page.**
+
+**Criterion 1 — Day clearly named:** Both mastheads state "Saturday 5 December 2026" prominently. Tie.
+
+**Criterion 2 — Story selection and geographic coverage:** Both cover the same broad slate (Bitcoin, Fort Hood, Russia oil cap, India, Ukraine, Nigeria, Ethiopia, China, US politics, Gaza). B advertises "29 stories" vs A's "28," and B's world map explicitly ties pins to stories, making its geographic claim verifiable and coherent. Slight edge to B.
+
+**Criterion 3 — Accuracy and readability:** Both use consistent headline/summary/figure structure. B's "Pins match stories 1:1" annotation signals internal consistency between the map and the grid; A's map is present but the linkage is looser. Edge to B.
+
+**Criterion 4 — Faithfulness without hype:** Both are restrained — factual headlines ("Army executes Fort Hood shooter by firing squad," "Bitcoin sinks to $40,833, lowest since Jan 2024") without sensationalism. Tie.
+
+**Criterion 5 — Craft and legibility at 300px:** Both grids are dense but legible, with strong color-coded tiles and readable stat chips. B's map panel is cleaner and its pin-to-story correspondence aids comprehension at small size; A's bottom strip is slightly more cluttered. Edge to B.
+
+**Overall:** The two entries are near-twins in content, but B wins on internal coherence (map/story alignment), story count transparency, and slightly tidier small-size rendering. **Entry B.**
+
+[usage: 348 in + 425 out tokens, est cost $0.00000]

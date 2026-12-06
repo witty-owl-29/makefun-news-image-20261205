@@ -1,0 +1,15 @@
+**Verdict: Entry A is the stronger front page.**
+
+**Criterion 1 — Day named:** Both lead with "Saturday 5 December 2026" in the masthead and both include a date-check footnote. Tie.
+
+**Criterion 2 — Story selection and geography:** The two pages share an essentially identical 13-story slate (Bitcoin, Fort Hood, Kherson, Delhi, Banjul, Abu Dhabi, Dzerzhinsk, Sydney, strait deal, Balasore, Brussels, Fiji, Doha) plus the same 16 secondary stories and timeline. Tie.
+
+**Criterion 3 — Accuracy and readability:** Both are clean, sourced, and internally consistent (stats strip matches headlines). B's "WHY:" boxes add useful context, but A's copy is equally accurate and slightly tighter. Slight edge A for concision; B for context. Roughly even.
+
+**Criterion 4 — Faithfulness without hype:** Both attribute carefully and use "REPORTED" vs "CONFIRMED" tags sensibly. B's "WHY" boxes are a genuine plus for faithfulness, but B's story 3 headline ("Putin promises India uninterrupted oil") slightly overstates a promise; A's "Oil keeps flowing" kicker is more neutral. Edge A.
+
+**Criterion 5 — Craft and legibility at 300px:** This is the decider. A's illustrations are distinct and readable: the Bitcoin line chart, the prison-cell firing-squad silhouette, the burning sun over a city, the marble-drum ballot box, the F1 car, the quake depth graphic. B's art is weaker and sometimes cryptic — story 2's firing-squad scene is an ambiguous brown shape, story 3's oil-pipeline scene is muddled, story 12's seismograph is fine but story 13's globe-in-boat is odd. B's red price tag and "1961"/"4 yrs" badges are nice touches, but overall A's panels communicate faster at small size. Edge A.
+
+**Overall:** B's contextual "WHY" boxes are admirable, but A matches it on substance and clearly beats it on visual craft and recognisability — the criterion most likely to separate two otherwise near-identical pages. **Pick: Entry A.**
+
+[usage: 2844 in + 631 out tokens, est cost $0.00000]

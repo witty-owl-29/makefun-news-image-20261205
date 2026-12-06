@@ -73,16 +73,16 @@ def fit_font(draw, text, path, px, max_w, min_px=8):
 def draw_banner(draw, x, y, w, text, px):
     """Outcome banner strip across the bottom inside of a scene."""
     fnt = fit_font(draw, text, SANS_B, px, w - 16)
-    bh = int(px * 1.55)
-    draw.rectangle([x, y - bh, x + w, y], fill=BANNER_BG)
+    bh = int(px * 1.6)
+    draw.rectangle([x, y - bh, x + w, y], fill=(10, 32, 66))
     draw.text((x + (w - tw(draw, text, fnt)) / 2, y - bh + (bh - px) / 2 - 1),
-              text, font=fnt, fill=YELLOW)
+              text, font=fnt, fill=(255, 255, 255))
     return bh
 
 
 def draw_panel(draw, img, story, x, y, w, h, lead=False):
     draw.rounded_rectangle([x, y, x + w, y + h], radius=8, fill=CARD, outline=BORDER, width=2)
-    scene_h = int(h * (0.52 if lead else 0.42))
+    scene_h = int(h * (0.47 if lead else 0.42))
     scene = draw_scene(story["scene"], w - 4, scene_h)
     img.paste(scene, (x + 2, y + 2))
     # number chip
@@ -92,6 +92,13 @@ def draw_panel(draw, img, story, x, y, w, h, lead=False):
     draw.rounded_rectangle([x + 6, y + 6, x + 6 + cw, y + 6 + (22 if lead else 18)],
                            radius=5, fill=(0, 92, 184))
     draw.text((x + 12, y + (8 if lead else 7)), label, font=nf, fill=(255, 255, 255))
+    # key-number chip inside the scene, top right
+    if story.get("chip"):
+        cf = font(SANS_B, 16 if lead else 12)
+        cwid = tw(draw, story["chip"], cf) + 14
+        draw.rounded_rectangle([x + w - cwid - 6, y + 6, x + w - 6, y + 6 + (24 if lead else 19)],
+                               radius=5, fill=(210, 30, 40))
+        draw.text((x + w - cwid + 1, y + (9 if lead else 8)), story["chip"], font=cf, fill=(255, 255, 255))
     # outcome banner inside the scene
     draw_banner(draw, x + 2, y + 2 + scene_h, w - 4, story["banner"], 17 if lead else 12)
     cy = y + 2 + scene_h + 4
@@ -110,6 +117,15 @@ def draw_panel(draw, img, story, x, y, w, h, lead=False):
     for ln in wrap(draw, story["summary"], sf, w - 16, 3):
         draw.text((x + 8, cy), ln, font=sf, fill=SUB)
         cy += 14 if lead else 12
+    # why-it-matters line on lead panels
+    if lead and story.get("why"):
+        cy += 2
+        wf = font(SANS_B, 10)
+        draw.text((x + 8, cy), "WHY IT MATTERS", font=wf, fill=(190, 110, 20))
+        cy += 13
+        for ln in wrap(draw, story["why"], font(SANS, 10.5), w - 16, 2):
+            draw.text((x + 8, cy), ln, font=font(SANS, 10.5), fill=INK)
+            cy += 13
     # caption: date + source, and attribution pill at the panel foot
     capf = font(SANS_I, 10.5 if lead else 9)
     draw.text((x + 8, y + h - 18), f"5 Dec · {story['source']}", font=capf, fill=SUB)
@@ -155,38 +171,38 @@ def main():
 
     panels = {p["n"]: p for p in data["panels"]}
     # lead row: three biggest wire stories
-    ly, lh = 146, 264
+    ly, lh = 146, 296
     lw = (CW - 16) / 3
     for i, n in enumerate((1, 2, 3)):
         draw_panel(d, img, panels[n], int(MARGIN + i * (lw + 8)), ly, int(lw), lh, lead=True)
     # rows of five
     for r, row in enumerate(((4, 5, 6, 7, 8), (9, 10, 11, 12, 13))):
-        ry = 416 + r * 190
+        ry = 448 + r * 184
         pw = (CW - 32) / 5
         for i, n in enumerate(row):
-            draw_panel(d, img, panels[n], int(MARGIN + i * (pw + 8)), ry, int(pw), 184)
+            draw_panel(d, img, panels[n], int(MARGIN + i * (pw + 8)), ry, int(pw), 178)
 
     # timeline
-    ty = 802
+    ty = 816
     d.text((MARGIN, ty), "SATURDAY IN SIX MOMENTS · UTC", font=font(SANS_B, 11), fill=(0, 92, 184))
     tw6 = CW / 6
     d.line([(MARGIN, ty + 18), (W - MARGIN, ty + 18)], fill=(210, 30, 40), width=2)
     for i, ev in enumerate(data["timeline"]):
         cx = MARGIN + i * tw6
         d.ellipse([cx + 4, ty + 14, cx + 12, ty + 22], fill=(210, 30, 40))
-        d.text((cx + 2, ty + 24), ev["utc"], font=font(SANS_B, 12), fill=INK)
-        d.text((cx + 2, ty + 38), ev["text"], font=font(SANS, 8.5), fill=SUB)
+        d.text((cx + 2, ty + 24), ev["utc"], font=font(SANS_B, 12.5), fill=INK)
+        d.text((cx + 2, ty + 39), ev["text"], font=font(SANS, 9.5), fill=SUB)
 
     # bottom: also stories + map
-    by, bh = 852, 140
+    by, bh = 862, 130
     aw = 545
     d.rounded_rectangle([MARGIN, by, MARGIN + aw, by + bh], radius=8, fill=CARD, outline=BORDER, width=2)
     d.text((MARGIN + 10, by + 6), "ALSO ON SATURDAY · 16 MORE STORIES", font=font(SANS_B, 11.5), fill=(0, 92, 184))
-    af = font(SANS, 10.5)
+    af = font(SANS, 10)
     col_w = (aw - 24) / 2
     for i, item in enumerate(data["also"]):
         cx = MARGIN + 10 + (i // 8) * col_w
-        cy = by + 26 + (i % 8) * 14
+        cy = by + 24 + (i % 8) * 12.5
         d.text((cx, cy), "• " + item, font=af, fill=INK)
 
     mx = MARGIN + aw + 8
@@ -196,7 +212,7 @@ def main():
     d.text((mx + mw - 118, by + 7), "salmon = story country", font=font(SANS_I, 8.5), fill=SUB)
     story_countries = {p["country"] for p in data["panels"]}
     offs = {1: (14, -10), 2: (0, -13), 3: (2, -14), 4: (-16, -12), 5: (-12, 6), 6: (13, -6),
-            7: (10, -10), 8: (0, 12), 9: (12, 8), 10: (14, 9), 11: (-13, -6), 12: (0, -13), 13: (-13, 4)}
+            7: (10, -10), 8: (11, -4), 9: (12, 8), 10: (14, 9), 11: (-13, -6), 12: (0, -13), 13: (-13, 4)}
     map_w, map_h = mw - 12, bh - 40
     pins = [(p["n"], p["lonlat"][0], p["lonlat"][1], offs[p["n"]][0], offs[p["n"]][1]) for p in data["panels"]]
     map_img = render_world_map(map_w, map_h, story_countries, pins)

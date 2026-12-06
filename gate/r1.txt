@@ -1,0 +1,15 @@
+**Verdict: Entry A is the stronger front page.**
+
+**Criterion 1 — Day clearly named:** Both lead with "Saturday 5 December 2026" in a large masthead, and both include a date-check footer confirming every story is dated 5 Dec 2026. Tie.
+
+**Criterion 2 — Story selection and geographic coverage:** The two pages are nearly identical in content — same 13 lead stories (Bitcoin, Fort Hood execution, Kherson, Putin–India oil, Gambia marble vote, Hadjar's F1 pole, Dzerzhinsk, Sydney heatwave, Malaysia–Singapore strait deal, Odisha hooch toll, frozen Russian assets, Fiji quake, Guterres/Doha) plus the same 16 secondary stories and timeline. Both span global markets, war, sport, elections, disasters and diplomacy. Tie.
+
+**Criterion 3 — Accuracy and readability:** Both are clean, sourced, and timestamped. Entry B adds "WHY" context boxes under the top three stories (e.g., explaining the 30% three-day Bitcoin slide and the 1961 firing-squad significance), which genuinely aids a reader unfamiliar with the news. Slight edge to B here.
+
+**Criterion 4 — Faithfulness without hype:** Both use sober hedged language ("Natogaz said", "Kyiv said; unverified", "reported" vs "confirmed" tags). Neither sensationalises. Tie.
+
+**Criterion 5 — Craft and legibility at 300px:** This is the decider. Entry A's illustrations are distinct and instantly recognisable: a falling Bitcoin price line, a prison cell with a hooded figure, a burning sun over a dark city, the Indian flag, a ballot drum, an F1 car, a thermometer, national flags, a bottle, a bank facade, a quake map, and a mosque dome. Entry B's panels are more abstract — the Bitcoin panel is ambiguous red squares, the Fort Hood scene reads as floating shapes, the Dzerzhinsk panel is murky — and at small sizes several become hard to parse. A's colour-coded story bands and clearer panel imagery hold up better when scaled down.
+
+**Overall:** B's "WHY" boxes are a real editorial plus, but A matches it on substance and clearly beats it on visual craft and small-size legibility, which is where these front pages most differ. **Entry A wins.**
+
+[usage: 2844 in + 643 out tokens, est cost $0.00000]

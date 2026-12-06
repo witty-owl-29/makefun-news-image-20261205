@@ -1,0 +1,15 @@
+**Verdict: Entry A is the stronger front page.**
+
+**Criterion 1 — Day clearly named:** Both mastheads state "Saturday 5 December 2026" prominently, and both include a "Saturday in Six Moments" UTC timeline plus a date-check footer. Tie.
+
+**Criterion 2 — Story selection and geographic coverage:** Both carry the same 13 lead stories (Bitcoin, Fort Hood execution, Kherson heat, India oil, Gambia marble vote, F1 pole, Dzerzhinsk, Sydney heatwave, Malaysia–Singapore strait deal, Odisha toll, frozen assets, Fiji quake, Guterres) plus 16 secondary stories spanning sport, tech, and disaster across every inhabited continent. Tie.
+
+**Criterion 3 — Accuracy and readability:** Both are careful with attribution, UTC timestamps, and hedged sourcing ("Naftogaz said", "Kyiv said"). A adds a "WHY IT MATTERS" explainer line to every lead story, which improves readability and context without adding claims. B's copy is equally accurate but slightly terser; A's "WHY IT MATTERS" boxes give it the edge.
+
+**Criterion 4 — Faithfulness without hype:** Both use sober headlines and status tags (CONFIRMED / OFFICIAL / REPORTED). A's tags are colour-coded and paired with named sources per story; B's are similar. Roughly a tie, with A marginally better signposted.
+
+**Criterion 5 — Craft and legibility at 300px:** This is the decisive difference. A's illustrations are genuinely pictorial and recognisable: a gold Bitcoin with a falling red line, prison bars with a silhouette for the firing-squad story, cooling towers and a struck pylon for Kherson, a checkered-flag F1 car, a flag for the India story, a dome for Doha. B's tiles are more abstract — story 3 is an ambiguous striped bar, story 12 is a squiggly seismograph trace, story 2 is a murky brown shape — and would read as noise at 300px. A's layout (kicker bars, source/date lines, colour-coded badges) also survives downscaling better.
+
+**Overall: Entry A**, for clearer illustrative craft, better context per story, and equal rigour everywhere else.
+
+[usage: 2844 in + 596 out tokens, est cost $0.00000]

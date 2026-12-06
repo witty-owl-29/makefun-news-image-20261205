@@ -1,0 +1,15 @@
+**Winner: Entry A.**
+
+**Criterion 1 — Day named:** Both name "Saturday 5 December 2026" prominently. Tie.
+
+**Criterion 2 — Selection and geography:** Both carry the same 13 lead stories with a good global spread (US, India, Ukraine, Gambia, Fiji, Malaysia/Singapore, Odisha, Brussels, Doha) plus 16 secondary stories and a map. Tie.
+
+**Criterion 3 — Accuracy and readability:** Both are accurate and sourced. B adds useful context (Hasan's 13 victims at Fort Hood in 2009), but its "first US military execution in 65 years, by firing squad since WWII" phrasing is muddled compared with A's cleaner "first US military execution since 1961." A's body copy is tighter and easier to parse. Edge: A.
+
+**Criterion 4 — Faithfulness without hype:** A's deck ("a Saturday of markets, justice and poles") is restrained. B's deck — "an execution, a city left freezing" — leans dramatic, and its banner labels ("Lowest since Jan 2024," "First since 1961") shout more than inform. Edge: A.
+
+**Criterion 5 — Craft at 300px:** This is decisive. A's "Saturday in six moments" timeline is fully legible; B's is clipped mid-line ("Gambia polls open," "Bitcoin falls $40,833 low" cut off). B's story-2 illustration is a dark, near-abstract block, while A's scenes (F1 car, marble bowl, power plant, flags) are all recognisable. A's headline hierarchy also reads better at small size. Edge: A, clearly.
+
+**Overall: Entry A** — same editorial substance, but cleaner reporting, less hype, and noticeably better legibility and illustration craft.
+
+[usage: 2844 in + 556 out tokens, est cost $0.00000]

@@ -1,0 +1,15 @@
+**Verdict: Entry A is the stronger front page.**
+
+**Criterion 1 — Day clearly named:** Both name "Saturday 5 December 2026" prominently and both include a "Saturday in Six Moments" UTC timeline plus a date-check footer. Tie.
+
+**Criterion 2 — Story selection and geography:** Both carry the same 13 lead stories (Bitcoin, Fort Hood, Kherson, India oil, Gambia, F1, Dzerzhinsk, Sydney heat, Malaysia–Singapore, Odisha, Brussels, Fiji quake, Doha) plus 16 secondary stories and a world map. Tie — the agendas are essentially identical.
+
+**Criterion 3 — Accuracy and readability:** Both are clean and sourced. A's copy is slightly tighter and better explained: "the first US military execution in 65 years, by firing squad since WWII" reads more precisely than B's "first US military execution since 1961" (which is fine but less informative), and A's Kherson item explains the mechanism ("left tens of thousands without heat and power"). A's "why it matters" lines are fuller. Edge: A.
+
+**Criterion 4 — Faithfulness without hype:** Both use sober hedging labels (CONFIRMED / OFFICIAL / REPORTED) and avoid sensationalism. A's deck ("a Saturday of shocks, votes and poles") is marginally more editorial than B's, but both stay restrained. Tie.
+
+**Criterion 5 — Craft and legibility at 300px:** This is the decisive gap. A's illustrations are consistently recognisable: the descending Bitcoin chart with coin, the prison-cell firing-squad scene, the burning power plant, the Indian flag, the marble jar, the F1 car, the thermometer. B's art is weaker in several slots — story 3 (India oil) is a confusing flag collage with a floating "4 yrs" tag, story 11 (Brussels) is an ambiguous building blob, story 12 (Fiji) is just an ECG-style squiggle, and story 9's flags are muddled. At 300px, A's scenes read as pictures; several of B's read as noise. Clear edge: A.
+
+**Overall: Entry A**, winning on reporting precision and substantially on illustrative craft, with the story agenda and date handling equal.
+
+[usage: 2844 in + 603 out tokens, est cost $0.00000]

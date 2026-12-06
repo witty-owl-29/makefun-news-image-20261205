@@ -1,0 +1,17 @@
+**Entry A is the stronger front page.**
+
+Both entries share the same skeleton — masthead naming "Saturday 5 December 2026," a stat strip, 13 illustrated stories, a UTC timeline, 16 more stories, a world map, and a date-check footer — so the judging comes down to execution.
+
+**Criterion 1 — Day named:** Tie. Both state the full date prominently in the masthead and reinforce it with a "Saturday in six moments" timeline and a date-check footer.
+
+**Criterion 2 — Story selection and coverage:** Tie. Both carry an identical, well-balanced slate: markets, US justice, Ukraine war, India diplomacy, Gambia election, F1, weather, Singapore/Malaysia, Odisha, Brussels, Fiji quake, Doha — spanning all inhabited continents plus sport and disaster.
+
+**Criterion 3 — Accuracy and readability:** Slight edge to A. Both are clean, but A adds a "WHY IT MATTERS" line to every story (e.g., "Three days of selling erased about 30% since Wednesday's open"), giving readers context B lacks. B's story 3 ("Putin promises India uninterrupted oil") is punchier but less precise than A's "will keep flowing despite US pressure."
+
+**Criterion 4 — Faithfulness without hype:** Tie. Both attribute every claim (Reuters, AP, Natogaz, USGS, etc.), tag confirmation status, and avoid sensationalism. B's "first US military execution since 1961" and A's "first since 1961, by firing squad since WWII" are equally restrained.
+
+**Criterion 5 — Craft and legibility at 300px:** Clear edge to A. A's illustrations are genuinely recognisable scenes: the bitcoin price chart with the coin, the prison cell with a figure, the burning power plant, the Indian flag with an oil drop, the F1 car with checkered flag, the marble-drawn ballot box. B's drawings are more abstract and sometimes confusing — story 3's flag is garbled, story 12 is just a waveform strip, story 2's firing-squad scene is hard to parse, and the "4 yrs" badge on story 3 is unexplained. A's badges ($40,833, 19:17, 40,500) directly match the story data; B's "1961" and "4 yrs" badges are less legible.
+
+**Verdict:** With identical news judgment, A wins on explanatory depth and markedly better illustration craft — the drawn scenes actually communicate the stories at small size. **Entry A.**
+
+[usage: 2844 in + 640 out tokens, est cost $0.00000]

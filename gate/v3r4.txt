@@ -1,0 +1,15 @@
+**Verdict: Entry A is the stronger front page.**
+
+**Criterion 1 — Day clearly named:** Both name "Saturday 5 December 2026" prominently. Tie.
+
+**Criterion 2 — Story selection and geography:** Both carry the same 13 lead stories with strong global spread (US, India, Russia/Ukraine, Gambia, UAE, Australia, Malaysia/Singapore, Fiji, Qatar) plus 16 secondary stories. A's deck ("a Saturday of markets, justice and poles") frames the mix slightly better. Slight edge to A.
+
+**Criterion 3 — Accuracy and readability:** Both are accurate and consistent (dates, sources, UTC times, status tags). But B has a visible production flaw: the "Saturday in six moments" timeline labels are clipped/cut off at the bottom edge ("Gambia polls open", "Bitcoin…", "Hasan pronounced dead" are truncated). A's timeline is fully legible. Clear edge to A.
+
+**Criterion 4 — Faithfulness without hype:** Both are restrained; hedged sourcing ("Kyiv said", "Nafrogaz said", "USGS said") and status tags in both. A's "WHY" boxes are factual; B's "WHY IT MATTERS" boxes add useful context (e.g., Hasan's 2009 attack) without hype. Tie or hair's breadth to B.
+
+**Criterion 5 — Craft and legibility at 300px:** This is decisive. A's illustrations are clean and instantly recognisable: the falling bitcoin chart with "$40,833", the firing-squad scene with the 1961 tag, the Indian tricolour, the red F1 car, the marble-drum election scene, the burning plant. B's art is more abstract and murkier — story 2 is a dark, hard-to-parse interior, story 3 is a jumble of shapes, and the timeline clipping compounds the legibility problem. A also keeps all text within its boxes. Clear edge to A.
+
+**Overall: Entry A** — equal in substance, but better executed, fully legible, and with more recognisable drawn scenes.
+
+[usage: 2844 in + 516 out tokens, est cost $0.00000]

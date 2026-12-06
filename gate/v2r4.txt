@@ -1,0 +1,15 @@
+**Verdict: Entry A is the stronger front page.**
+
+**Criterion 1 — Day clearly named:** Both lead with "Saturday 5 December 2026" in large type. Tie.
+
+**Criterion 2 — Story selection and geographic coverage:** Both carry the same 29-story skeleton (markets, Fort Hood, India oil, Kherson, Gambia, F1, Dzerzhinsk, Sydney, Malaysia/Singapore, Odisha, Brussels, Fiji, Doha) plus 16 secondary stories and a world map. A's map pins are placed more sensibly over their countries; B's pins drift (e.g., pin 2 sits oddly, pin 8 lands in the ocean near Antarctica). Edge: A.
+
+**Criterion 3 — Accuracy and readability:** A's body text is clean and consistently legible. B suffers from several legibility failures: the timeline captions are barely readable ("Gambia polls open" renders garbled), and there's a typo ("SpaceX NR0L-132"). B also has internal redundancy — the banner "First since 1961" duplicates the "WHY IT MATTERS" line verbatim in spirit, and "65 years, by firing squad since WWII" is slightly muddled phrasing. Edge: A.
+
+**Criterion 4 — Faithfulness without hype:** Both use sober sourcing tags (CONFIRMED/REPORTED/OFFICIAL) and named sources. B's subtitle "a Saturday of shocks" is marginally more sensational than A's "markets, justice and poles," and B's big banner claims ("Lowest since Jan 2024," "40,500 without heat") add drama without adding information. Edge: A, slightly.
+
+**Criterion 5 — Craft and legibility at 300px:** This is decisive. A's illustrations are genuinely recognisable: a falling bitcoin chart with a "3 DAYS · 30%" tag, a gurney/execution scene, the Indian tricolour, a red F1 car with checkered flag, a burning factory, a thermometer, paired national flags, a marble bowl, a seismograph, a globe on a stand. B's tiles trend abstract — the Fort Hood scene is a dark, hard-to-read interior, the Dzerzhinsk plant is three vague flames, the Fiji quake is a green blob with an arrow, the Doha dome is generic. B's small text (timeline, map labels) also degrades badly at 300px. Clear edge: A.
+
+**Overall: Entry A wins**, primarily on illustration recognisability and small-type legibility, with better map accuracy and less redundant/hyped presentation as supporting factors.
+
+[usage: 2844 in + 688 out tokens, est cost $0.00000]

@@ -1,0 +1,15 @@
+**Winner: Entry A.**
+
+**Criterion 1 — Day named:** Both mastheads read "Saturday 5 December 2026." Tie.
+
+**Criterion 2 — Story selection and geographic coverage:** Both cover a similar global spread (Brazil, US, Russia/Ukraine, India, China, Antarctica, Mali, Gibraltar, Yemen). B adds a few extra items and flag markers, giving slightly wider visual geographic cueing, but A's selection is comparable and its world map "Pins match stories" panel serves the same function. Slight edge to B, marginal.
+
+**Criterion 3 — Accuracy and readability:** This is decisive. A's headlines are complete and parse cleanly ("Bolson signs a $40,833, lowest since Jan 2024" reads awkwardly in both, but A's other decks — "Army executes Fort Hood shooter by firing squad," "Putin pressures India with record oil import," "Major quake strikes T," "Drop 78M, 40,000 circles" — are fuller sentences with context lines beneath). B's headlines are frequently truncated mid-thought ("Bolson signs a $40,833 lowest…", "Russian oil price…", "Antarctica heatwave hit" with the deck cut off), forcing the reader to guess. A is clearly more readable and self-contained. **A wins.**
+
+**Criterion 4 — Faithfulness without hype:** Both use restrained, data-anchored headlines with figures and context. Neither sensationalises. Tie, with A's fuller decks giving slightly better context.
+
+**Criterion 5 — Craft and legibility at 300px:** B is more ambitious with drawn scenes per story (flags, icons, small illustrations), which aids recognition, but at 300px many of B's illustrations become noise and its truncated text compounds the problem. A's cleaner grid, larger type, and fewer-but-clearer graphic elements hold up better at small size; its scenes are fewer but more recognisable. **A wins.**
+
+**Overall:** B shows more illustrative ambition, but A delivers a more legible, complete, and trustworthy front page — the better newspaper. **Entry A is the stronger front page.**
+
+[usage: 348 in + 641 out tokens, est cost $0.00000]

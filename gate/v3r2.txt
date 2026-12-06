@@ -1,0 +1,15 @@
+**Verdict: Entry A is the stronger front page.**
+
+**Criterion 1 — Day clearly named:** Both lead with "Saturday 5 December 2026" in the masthead and both include a "Saturday in Six Moments" UTC timeline plus a date-check footer. Tie.
+
+**Criterion 2 — Story selection and geographic coverage:** Both carry the same 13 lead stories spanning markets (Bitcoin), US justice (Fort Hood), Ukraine (Kherson, Dzerzhinsk), India, Gambia, F1 Abu Dhabi, Australia, Malaysia–Singapore, Odisha, Brussels, Fiji, and Doha — genuinely global. Tie.
+
+**Criterion 3 — Accuracy and readability:** Both are disciplined: consistent datelines, named sources, status tags (CONFIRMED/REPORTED/OFFICIAL), and matching numbers ($40,833, 19:17, 40,500, 1:23.956, M6.4). A adds a "WHY IT MATTERS" line to nearly every story, which improves explanatory value; B includes it on only three. A also dates its sources ("5 Dec · Reuters"), reinforcing the day. **A edges ahead.**
+
+**Criterion 4 — Faithfulness without hype:** Both hedge carefully ("Nafogaz said", "Kyiv said", "damage is unverified"). B's headline "Russian oil will keep flowing" slightly overstates what a promise can guarantee; A's "Putin promises India oil" attributes the claim correctly. **A slightly better.**
+
+**Criterion 5 — Craft and legibility at 300px:** This is the decisive gap. A's illustrations are distinct and readable: a falling Bitcoin chart, a prison cell, cooling towers, an Indian flag, a ballot drum, an F1 car, burning workshops, a thermometer, national flags, a judicial file, a parliament, a quake island, and the Doha dome. B's art is more abstract and several panels are hard to parse at small size — story 3 (a green field with a "4 yrs" badge), story 9 (two flags), and story 12 (a waveform) don't clearly depict their subjects. B also adds red price/badge overlays that add clutter without information. A's map pins sit cleanly on story countries; B's pin placement is looser. **A clearly wins.**
+
+**Overall: Entry A** — same news judgment, but better explanatory framing, more careful attribution, and noticeably more legible, recognisable artwork.
+
+[usage: 2844 in + 631 out tokens, est cost $0.00000]

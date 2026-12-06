@@ -1,0 +1,15 @@
+**Verdict: Entry A is the stronger front page.**
+
+**Criterion 1 — Day clearly named:** Both lead with "Saturday 5 December 2026" in large type, and both include a "Saturday in Six Moments" timeline and a date check excluding 4 Dec stories. Tie.
+
+**Criterion 2 — Story selection and geographic coverage:** Both carry the same 13 lead stories plus 16 secondary items, spanning markets (Bitcoin), US justice (Fort Hood), India/Russia oil, Ukraine war, Gambia's marble vote, F1, Australia heat, Malaysia–Singapore, Odisha, Brussels, Fiji quake, and Doha — with a world map pinning each. Equivalent breadth. Tie.
+
+**Criterion 3 — Accuracy and readability:** Both are clean and sourced. B adds a little extra factual texture (Hasan "killed 13 soldiers at the same base in 2009"; Bitcoin "66% below the $126,200 record"), a marginal edge to B. But B's timeline captions are clipped mid-line ("Gambia polls open", "Bitcoin $40,833 low" cut off), which hurts readability. Slight edge A.
+
+**Criterion 4 — Faithfulness without hype:** Both use sober hedged language ("confirmed damage", "Ukraine GS said", "REPORTED" vs "CONFIRMED" tags). Neither sensationalises the execution or quake. Tie.
+
+**Criterion 5 — Craft and legibility at 300px:** This is decisive. A's illustrations are distinct and readable: the falling Bitcoin chart with "▼ 3 DAYS: -30%", the gurney for the execution, the Indian flag, the red F1 car, the burning plant, the marble urn, the quake seismograph. B's scenes are weaker — story 2 is a murky dark room that reads poorly at small size, story 7 is an abstract flame graphic, and the timeline text is truncated. A's layout also breathes better; B's bottom section feels cramped with overlapping/clipped labels.
+
+**Overall: Entry A**, for superior visual craft and legibility, with B's small accuracy edge not enough to overcome its rendering problems.
+
+[usage: 2844 in + 538 out tokens, est cost $0.00000]

@@ -1,0 +1,15 @@
+**Winner: Entry A.**
+
+**Criterion 1 — Day named:** Both name "Saturday 5 December 2026" prominently. Tie.
+
+**Criterion 2 — Story selection and geography:** Both carry the same 13 lead stories with strong global spread (US, Ukraine, India, Gambia, Abu Dhabi, Malaysia/Singapore, Fiji, Qatar) plus 16 secondary stories and a world map. Tie.
+
+**Criterion 3 — Accuracy and readability:** Both are accurate and consistent (dates, sources, UTC times, matching stats in the ticker). A edges ahead with "WHY IT MATTERS" context lines on every story and slightly fuller body copy (e.g., A explains the firing-squad significance twice and gives the Bitcoin drawdown math). B's copy is thinner and occasionally awkward ("closed their leaders' retreat by witnessing").
+
+**Criterion 4 — Faithfulness without hype:** Both use sober hedged language and label confirmation status (CONFIRMED/OFFICIAL/REPORTED). Tie.
+
+**Criterion 5 — Craft and legibility at 300px:** This is the decisive gap. A's illustrations are coherent pictograms: a falling Bitcoin chart, prison bars with a figure, a struck power plant, a checkered-flag F1 car, national flags, a seismograph scene. B's art degrades: story 3 is an unrecognisable flag fragment with a floating "4 yrs" tag, story 11 is a muddled white building, story 12's seismograph is a red smear, and story 2's rifle scene reads poorly. A's timeline, map, and date-check footer are also cleaner and better aligned.
+
+**Overall: Entry A** — equal on news judgement, sharper on context and clearly stronger on illustration craft and at-a-glance legibility.
+
+[usage: 2844 in + 462 out tokens, est cost $0.00000]

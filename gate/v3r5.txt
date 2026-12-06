@@ -1,0 +1,15 @@
+**Verdict: Entry A is the stronger front page.**
+
+**Criterion 1 — Day clearly named:** Both lead with "Saturday 5 December 2026" in the masthead and both include a "Saturday in Six Moments" timeline and a date check excluding 4 Dec stories. Tie.
+
+**Criterion 2 — Story selection and geography:** Near-identical 29-story budgets: markets, Fort Hood execution, Putin–Modi oil, Kherson heat strikes, Gambia's marble vote, Hadjar's pole, Dzerzhinsk, Sydney heatwave, Malaysia–Singapore strait deal, Odisha toll, Merz/frozen assets, Fiji quake, Doha/Gaza, plus 16 secondary stories spanning sport, space, and disasters. Both are globally balanced. Tie.
+
+**Criterion 3 — Accuracy and readability:** Both attribute sources and use status tags. B adds useful context ("Hasan killed 13 soldiers at the same base in 2009") and a record-price benchmark. But B's timeline labels are clipped ("Gambia polls open" cut off, "Bitcoin $40,833 low" truncated), which hurts readability. A's timeline is fully legible. **Edge: A.**
+
+**Criterion 4 — Faithfulness without hype:** Both are restrained; hedged language ("Ukraine confirms", "REPORTED" tags) is present in each. A's kicker promises "a Saturday of markets, justice and poles" — modest. B's "WHY IT MATTERS" lines are factual. Tie.
+
+**Criterion 5 — Craft and legibility at 300px:** This is decisive. A's illustrations are flat, high-contrast, and instantly readable: the falling bitcoin chart with a "3 DAYS · 30%" callout, the flag-and-marble scenes, the red F1 car, the thermometer. B's art is moodier and murkier — the Fort Hood cell block and the burning plant at story 7 are hard to parse at small size, and B's dark hero panels reduce headline contrast. A's map pins are also cleaner. **Clear edge: A.**
+
+**Overall: Entry A**, for superior legibility, cleaner craft, and a fully readable timeline, with story quality essentially equal.
+
+[usage: 2844 in + 563 out tokens, est cost $0.00000]

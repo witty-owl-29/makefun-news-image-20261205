@@ -1,0 +1,13 @@
+**Verdict: Entry A is the stronger front page.**
+
+**Criterion 1 — Day named:** Both mastheads clearly read "Saturday 5 December 2026." Tie.
+
+**Criterion 2 — Story selection and geographic coverage:** Both carry the same broad, credible mix: US (bitcoin, Fort Hood), Russia/Ukraine, India, Venezuela, Mexico, Nigeria, Japan, plus a world map. Tie.
+
+**Criterion 3 — Accuracy and readability:** This is where they diverge. A's headlines are cleaner: "Army executes Fort Hood shooter **by firing squad**" states the method plainly, while B's "Army executes Fort Hood shooter" is vaguer and slightly awkward. A's "40,500 without heat" adds concrete human impact to the Russian strike story. B's header line "29 STORIES · 9 REGIONS · 46 ALL-TIMES UTC" reads garbled, whereas A's "26 STORIES · 9 REGIONS · ALL TIMES UTC" is clean. Edge: A.
+
+**Criterion 4 — Faithfulness without hype:** A's kicker tags ("Lowest since Jan 2024," "First since 1961") are factual context, not hype. B's "Putin promises India oil 'for decades'" is a fair quote but slightly more promotional in placement. Edge: A.
+
+**Criterion 5 — Craft and legibility at 300px:** Both are well-built grids with recognisable drawn scenes (bitcoin coin, tank, submarine, map). A's slightly fewer stories give
+
+[usage: 348 in + 800 out tokens, est cost $0.00000]

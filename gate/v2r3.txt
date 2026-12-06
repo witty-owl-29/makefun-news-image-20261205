@@ -1,0 +1,13 @@
+**Verdict: Entry A is the stronger front page.**
+
+**Criterion 1 — Day clearly named:** Both lead with "Saturday 5 December 2026" in large type. A's headline is slightly larger and higher-contrast (yellow on blue), and both reinforce the date via the "DATE CHECK" footer and "5 Dec" source stamps. Tie, edge to A for legibility.
+
+**Criterion 2 — Story selection and geographic coverage:** Both carry the same 13 lead stories plus 16 secondary items, spanning markets (Bitcoin), US justice (Fort Hood), India/Russia oil, Ukraine war, Gambia's marble vote, F1, Sydney heat, Malaysia–Singapore, Odisha, Brussels, Fiji quake, and Doha — a genuinely global spread. Identical selection; tie.
+
+**Criterion 3 — Accuracy and readability:** B has a small internal inconsistency on story 2 ("first since 1961" banner vs "first US military execution since 1961" vs "first firing-squad since WWII" — three different framings). A has one slip ("since 1949" in the WHY box against "since 1961" in the body) but otherwise its copy is tighter and its numbers reconcile (e.g., Bitcoin: $42,000 Friday close → $40,833, ~30% off since Wednesday, "stalled near $43,300" explained). A's body text is also set slightly larger and reads more cleanly. **A wins.**
+
+**Criterion 4 — Faithfulness without hype:** Both attribute every story and use sober status tags. B's deck — "a Saturday of shocks" — leans dramatic; A's "a Saturday of markets, justice and poles" is more descriptive. B's story-2 illustration (a hooded figure before a dark cell) is more emotive than A's neutral gallows/squad graphic. **A wins.**
+
+
+
+[usage: 2844 in + 800 out tokens, est cost $0.00000]

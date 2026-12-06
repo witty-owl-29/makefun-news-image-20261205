@@ -1,0 +1,15 @@
+**Winner: Entry A.**
+
+**Criterion 1 — Day named:** Both mastheads read "Saturday 5 December 2026" clearly. Tie.
+
+**Criterion 2 — Story selection and geographic coverage:** A carries 11 stories spanning the US, Russia/Ukraine, Middle East, India, Mali, China, and global markets, with a matching 11-pin world map. B has 10 stories and devotes two slots to Bitcoin ($90,000 low and a "BTC bounce"), which crowds out international coverage — its map has one fewer pin. A's mix (oil sanctions, ship seizure, Putin–India, Mali, Ukraine strikes) is broader and more newsworthy. **A.**
+
+**Criterion 3 — Accuracy and readability:** Both use consistent headline/deck/figure structure and are legible. A's decks ("Kyiv says drones hit two buildings as attacks continue") are informative; B's are comparable but the duplicate crypto angle reads as filler. Slight edge **A**.
+
+**Criterion 4 — Faithfulness without hype:** B's "BTC bounce" framing and double-crypto emphasis tilt toward market hype; A's headlines ("Putin pressures India with oil tariff call", "Netanyahu hits out at...") are direct but restrained. **A.**
+
+**Criterion 5 — Craft at 300px:** Both are well-organised with recognisable drawn scenes (flame icons, ships, flags, charts). B's large coin/rocket illustrations for the Bitcoin stories are clear, but A's iconography (oil barrels, ships, maps) is equally readable and better matched to hard news. Roughly a tie, with A's tighter grid slightly cleaner.
+
+**Overall: Entry A** — same day-naming and craft quality, but stronger story selection, wider geographic coverage, and more sober framing.
+
+[usage: 348 in + 544 out tokens, est cost $0.00000]

@@ -1,0 +1,15 @@
+**Verdict: Entry A is the stronger front page.**
+
+**Criterion 1 — Day clearly named:** Both lead with "Saturday 5 December 2026" in the masthead and reinforce it with a "Saturday in Six Moments" timeline and a date-check footer. Tie.
+
+**Criterion 2 — Story selection and geography:** Near-identical 29-story agendas: markets, Fort Hood, India oil diplomacy, Kherson, Gambia's marble vote, Hadjar's pole, Dzerzhinsk, Sydney heat, the Malaysia–Singapore strait deal, Odisha, frozen Russian assets, Fiji quake, Doha — plus 16 secondary stories and a world map. Both cover every inhabited continent. Tie.
+
+**Criterion 3 — Accuracy and readability:** A is cleaner. Its Fort Hood "WHY" box states plainly that it was the first US firing-squad execution since 1961. B's version — "the first US military execution in 65 years, by firing squad since WWII" — is muddled (65 years from 2026 is 1961, but the WWII clause confuses the claim). A also gives a clearer Bitcoin context ("erased about 30% since Wednesday's open") versus B's more cluttered "−66% below the $126,200 record." Edge: A.
+
+**Criterion 4 — Faithfulness without hype:** Both use sober hedged labels (CONFIRMED / OFFICIAL / REPORTED) and named sources. B's banner captions ("OIL KEEPS FLOWING", "BOUNDARY SEALED", "ASSETS FROZEN") editorialise slightly more than A's neutral place-tags. Edge: A.
+
+**Criterion 5 — Craft and legibility at 300px:** A's pixel-art vignettes (F1 car with checkered flag, oil derrick, ballot urn, burning plant, flags) remain recognisable when shrunk. B's flat banners ("VOTING BY MARBLE", "PLANT BURNED") rely on text labels rather than drawn scenes, so they degrade into caption bars at small sizes. Edge: A.
+
+**Overall: Entry A**, for clearer explanatory reporting, less hype-prone presentation, and illustrations that hold up at small scale.
+
+[usage: 2844 in + 577 out tokens, est cost $0.00000]

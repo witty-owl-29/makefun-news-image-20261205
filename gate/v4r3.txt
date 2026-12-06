@@ -1,0 +1,15 @@
+**Verdict: Entry A is the stronger front page.**
+
+**Criterion 1 — Day clearly named:** Both name "Saturday 5 December 2026" prominently and both include a "DATE CHECK" footer excluding stories from 4 Dec. Tie.
+
+**Criterion 2 — Story selection and geographic coverage:** Both carry the same 13 lead stories plus 16 secondary stories, spanning markets, justice, war, diplomacy, sport, disaster, weather and quake, with a matching world map. Tie.
+
+**Criterion 3 — Accuracy and readability:** Both are clean and consistent. A adds a "WHY IT MATTERS" line to every lead story, which improves explanatory value without adding errors. A's story 2 ("first US military execution in 65 years, by firing squad since WWII") is slightly redundant but accurate; B's "first US military execution since 1961" is tighter. Minor edge to A for depth.
+
+**Criterion 4 — Faithfulness without hype:** Both attribute every claim (Reuters, AP, Nafogaz, USGS, etc.) and use sober hedged labels (CONFIRMED / REPORTED / OFFICIAL). Neither sensationalises. Tie.
+
+**Criterion 5 — Craft and legibility at 300px:** This is the decider. A's illustrations are more recognisable and better composed: the bitcoin candlestick chart, the prison cell with a figure behind bars, the burning power plant, the marble-drum election scene, the F1 car, and the thermometer all read clearly at small size. B's art is weaker in places — story 3's flag is muddled, story 12's seismograph is abstract, and several panels (5, 11) are less legible. A also has stronger typographic hierarchy with its "WHY IT MATTERS" blocks and cleaner stat strip.
+
+**Overall: Entry A**, primarily on craft and explanatory richness, with everything else essentially level.
+
+[usage: 2844 in + 604 out tokens, est cost $0.00000]
